@@ -1,0 +1,156 @@
+/* ---------- Base page ---------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6f8;
+  color: #333;
+  padding: 20px;
+}
+
+.page-title {
+  text-align: center;
+  color: #7b4fd6;
+  font-size: 2rem;
+  margin-bottom: 25px;
+}
+
+/* ---------- Layout ---------- */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+/* ---------- Cards ---------- */
+.card {
+  background: #fff;
+  width: 340px;
+  border: 1px solid #d9dee4;
+  border-radius: 6px;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.card-login {
+  border: 3px solid #5b4fd6;
+}
+
+.card-header {
+  background: #1f5a8a;
+  color: #fff;
+  text-align: center;
+  padding: 10px;
+  margin: -20px -20px 20px -20px;
+  border-radius: 6px 6px 0 0;
+  font-size: 1.2rem;
+}
+
+.card-header-plain {
+  text-align: center;
+  font-weight: normal;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+/* ---------- Form fields ---------- */
+.row {
+  display: flex;
+  gap: 12px;
+}
+
+.row .field {
+  flex: 1;
+}
+
+.field {
+  margin-bottom: 14px;
+}
+
+label {
+  display: block;
+  font-size: 0.85rem;
+  margin-bottom: 5px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #aab3bd;
+  border-radius: 3px;
+  font-size: 0.95rem;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #1f5a8a;
+  box-shadow: 0 0 0 2px rgba(31, 90, 138, 0.2);
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  cursor: pointer;
+  border: none;
+  border-radius: 3px;
+  padding: 10px 20px;
+  font-size: 0.95rem;
+}
+
+.btn-primary {
+  background: #1f7bc8;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: #185fa0;
+}
+
+.btn-full {
+  width: 100%;
+  margin-top: 6px;
+}
+
+.center {
+  text-align: center;
+}
+
+/* ---------- Login extras ---------- */
+.forgot {
+  display: inline-block;
+  color: #5b4fd6;
+  font-size: 0.85rem;
+  text-decoration: none;
+  margin-top: 10px;
+}
+
+.login-with {
+  text-align: center;
+  font-size: 0.85rem;
+  margin-top: 16px;
+  color: #555;
+}
+
+.social {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.btn-social {
+  flex: 1;
+  background: #fff;
+  border: 1px solid #aab3bd;
+  color: #333;
+}
+
+.btn-social:hover {
+  background: #f0f2f5;
+}
